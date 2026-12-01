@@ -1,0 +1,89 @@
+{
+  "configVersion": 1,
+  "timestamp": 1796135741622,
+  "index": "/yawmi-app/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/yawmi-app/chunk-1WgjXSTw.js",
+        "/yawmi-app/chunk-C5P6yiIj.js",
+        "/yawmi-app/chunk-Cn6g21ov.js",
+        "/yawmi-app/chunk-FAL4SVEV.js",
+        "/yawmi-app/chunk-G0aJuhS7.js",
+        "/yawmi-app/chunk-Lvkl4-CU.js",
+        "/yawmi-app/chunk-MEtg4ALv.js",
+        "/yawmi-app/chunk-QYRNJUB2.js",
+        "/yawmi-app/chunk-SVXWlUJR.js",
+        "/yawmi-app/chunk-SWCFGJJZ.js",
+        "/yawmi-app/chunk-TEQBCILC.js",
+        "/yawmi-app/index.html",
+        "/yawmi-app/main-SHCPVWR5.js",
+        "/yawmi-app/manifest.webmanifest",
+        "/yawmi-app/styles-HPAX63EA.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/yawmi-app/icon-192.png",
+        "/yawmi-app/icon-512.png",
+        "/yawmi-app/icon-maskable-512.png",
+        "/yawmi-app/icon.svg"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "/yawmi-app/chunk-1WgjXSTw.js": "d302cabc4fe734b95477086e5dd74d971b45bc5d",
+    "/yawmi-app/chunk-C5P6yiIj.js": "f40d7ad0c09d7f9487a493b0aebde508a3cf9f9c",
+    "/yawmi-app/chunk-Cn6g21ov.js": "96a3eabe01b39ce1eb93e399ea509c36dcf5956a",
+    "/yawmi-app/chunk-FAL4SVEV.js": "4bb510beaed300c38c710c2ad4b4bed43d7cf9f3",
+    "/yawmi-app/chunk-G0aJuhS7.js": "feec1590d736e64523c43dabf2e65fdd00d6e4dc",
+    "/yawmi-app/chunk-Lvkl4-CU.js": "2bc0456f9a4a4b9f454fda8fb5ad966be290951f",
+    "/yawmi-app/chunk-MEtg4ALv.js": "3a03d07438ceb5538b9e657484c2010db8bcddbe",
+    "/yawmi-app/chunk-QYRNJUB2.js": "1df403d20852294bd96ba6ecd0810b3d301aaeae",
+    "/yawmi-app/chunk-SVXWlUJR.js": "8737c1335feecafe93d54b4ff41acc887006348f",
+    "/yawmi-app/chunk-SWCFGJJZ.js": "fd05cae7c7e9e8e86abc1ea7d18a8d4336e6ac95",
+    "/yawmi-app/chunk-TEQBCILC.js": "d22b81ccc950461c42062f5b59a0967249982964",
+    "/yawmi-app/icon-192.png": "9f883c043dc9d3aa716adc30edefd9f9511bf863",
+    "/yawmi-app/icon-512.png": "c7d9c0dc6ba55a23c080cc8a01d9a75a1ba0d618",
+    "/yawmi-app/icon-maskable-512.png": "fd4ec2c0a8685373c7d51854fc84a33787d054aa",
+    "/yawmi-app/icon.svg": "51291623b7158a6c26d9e11cbf985b722d761ad5",
+    "/yawmi-app/index.html": "fd8801f96fffac880cf384dfa3377aec28a16a1e",
+    "/yawmi-app/main-SHCPVWR5.js": "ff2c3854d979c10ee39c750b60c1afb07fc85967",
+    "/yawmi-app/manifest.webmanifest": "21f0d1e89cf10f291d04b94cfc86716432c3a9fa",
+    "/yawmi-app/styles-HPAX63EA.css": "b90417f5ac44ed386846d3afce661ad379ccd51b"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
